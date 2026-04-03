@@ -1,0 +1,17 @@
+h1 {
+    font-size: 30px;
+}
+
+.style1 {
+    color: darkred;
+    font-family: verdana ;
+}
+
+.style2{
+    color: aliceblue;
+    font-family: arial;
+}
+
+#one{
+    font-style:italic;
+}
